@@ -45,7 +45,7 @@
 header {
     background-color:#FFF8F3;
     padding-top:50px;
-    background: url('../hero-dev-portfolio-resources/images/header_bg.png'), url("../hero-dev-portfolio-resources/images/developer.png"), #FFF8F3;
+    background: url('../images/header_bg.png'), url("../images/developer.png"), #FFF8F3;
     background-position: bottom right, top left;
     background-repeat: no-repeat;
     
@@ -138,4 +138,55 @@ nav .menu a{
 }
 .about-info .info-card h4 {
     font-size:20px;
+}
+
+#skill {
+    margin-top: 130px;
+}
+#skill .skill-container {
+    width: 71%;
+    max-width: 1140px;
+    margin:0 auto;
+}
+#skill .skill-heading {
+    max-width: 827px;
+    margin:0 auto;
+    text-align: center;
+}
+#skill .skill-heading h2 {
+    font-size:35px;
+    color:#181818;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+#skill .skill-heading p{
+    line-height: 30px;
+    font-size: 18px;
+    color:#757575;
+    margin-bottom: 50px;
+}
+#skill .skill-box {
+    display:flex;
+    gap:24px;
+}
+#skill .skill-box .skill-list {
+    /* border:1px solid red; */
+    box-shadow: 0 6px 50px 0 #00000010;
+    width: 267px;
+    padding:30px;
+
+}
+#skill .skill-box .skill-list img {
+    margin-bottom: 30px;
+}
+#skill .skill-box .skill-list h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color:#181818;
+    margin-bottom: 20px;
+}
+#skill .skill-box .skill-list p {
+    font-size: 16px;
+    line-height: 28px;
+    color:#757575;
 }
