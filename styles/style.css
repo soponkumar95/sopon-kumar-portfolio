@@ -25,6 +25,22 @@
     color:white;
 }
 
+.section-heading{
+    max-width: 827px;
+    text-align: center;
+    margin:0 auto;
+}
+.section-heading h2{
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+.section-heading p{
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 30px;
+    color: #757575;
+}
+
     /* main style */
 header {
     background-color:#FFF8F3;
@@ -32,8 +48,6 @@ header {
     background: url('../hero-dev-portfolio-resources/images/header_bg.png'), url("../hero-dev-portfolio-resources/images/developer.png"), #FFF8F3;
     background-position: bottom right, top left;
     background-repeat: no-repeat;
-
-    
     
 }
 nav {
@@ -97,4 +111,31 @@ nav .menu a{
 #banner .banner-image img {
     width:585px;
     vertical-align: middle;
+}
+
+#about {
+    padding-top:130px;
+}
+#about .about-container{
+    width:71%;
+    max-width: 1140px;
+    margin:0 auto;
+    text-align: center;
+    background-color: #FFF8F3;
+    padding:131px 156px;
+}
+
+#about .about-container .about-info {
+    display:flex;
+    justify-content: space-around;
+    max-width: 782px;
+    margin:0 auto;
+}
+.about-info p {
+    font-size:20px;
+    line-height: 30px;
+    color:#757575;
+}
+.about-info .info-card h4 {
+    font-size:20px;
 }
