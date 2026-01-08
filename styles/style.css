@@ -40,6 +40,9 @@
     line-height: 30px;
     color: #757575;
 }
+.text-center {
+    text-align: center;
+}
 
     /* main style */
 header {
@@ -97,8 +100,8 @@ nav .menu a{
     color:#757575;
     margin-bottom:30px;
 }
-#banner .banner-content button{
-     background-color:#FD6E0A;
+#banner .banner-content button, .btn{
+    background-color:#FD6E0A;
     border:none;
     border-radius:5px;
     padding: 18px 35px;
@@ -140,7 +143,7 @@ nav .menu a{
     font-size:20px;
 }
 
-#skill {
+#skill , .resume {
     margin-top: 130px;
 }
 #skill .skill-container {
@@ -189,4 +192,44 @@ nav .menu a{
     font-size: 16px;
     line-height: 28px;
     color:#757575;
+}
+
+.resume .resume-container {
+   width: 71%;
+   max-width: 1140px;
+   display:flex;
+   margin:113px auto 0;
+   gap:24px;
+
+}
+.resume .resume-container .resume-card {
+    max-width: 511px;
+    padding-right:20px;
+}
+.resume .resume-container .resume-card h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    
+}
+.resume .resume-container .resume-card h3 {
+    font-size: 25px;
+    font-weight: bold;
+    color:#474747;
+    margin-bottom: 10px;
+}
+
+.resume .resume-container .resume-card p {
+    font-size: 20px;
+    font-weight: 600;
+    color:#757575;
+    margin-bottom: 20px;
+}
+.resume .resume-container .resume-card .resume-text {
+    font-size: 16px;
+    line-height: 28px;
+    color:#757575;
+}
+hr {
+    margin:30px 0px;
 }
